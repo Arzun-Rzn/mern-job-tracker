@@ -1,12 +1,5 @@
-import React from 'react'
+import { Dashboard } from "./pages/Dashboard.jsx";
 
-const App = () => {
-  return (
-    <div>
-      <h1>HEYYYYYYY</h1>
-    </div>
-  )
+export default function App() {
+  return <Dashboard />;
 }
-
-export default App
-
